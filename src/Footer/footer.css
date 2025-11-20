@@ -1,0 +1,24 @@
+.footer__img {
+    max-width: 50px;
+    width: 100%;
+}
+
+.footer__nav {
+    margin-top: 50px;
+    background: var(--nav-color);
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+    }
+}
+
+.phone, .sms {
+    font-size: 20px;
+}
+
+body.dark .footer__img--insta, body.dark .footer__img--tg {
+  filter: brightness(0) invert(1);
+}

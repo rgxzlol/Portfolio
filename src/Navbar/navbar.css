@@ -1,0 +1,61 @@
+.navbar__moon{
+    max-width: 30px;
+    width: 100%;
+}
+
+.navbar__nav{
+    background: var(--nav-color);
+}
+
+.navbar__box1 {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.navbar__box2 {
+    margin-top: 20px;
+    padding-right: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.navbar__menu {
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+}
+
+.navbar__title {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.navbar__links {
+    transition: 500ms;
+
+    &:hover{
+        color: var(--text-color-reverse);
+    }
+}
+
+.navbar__moon {
+    max-height: 30px;
+    height: 100%;
+    max-width: 30px;
+    width: 100%;
+    transition: 0.3s ease-in-out;
+}
+
+.navbar__btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
